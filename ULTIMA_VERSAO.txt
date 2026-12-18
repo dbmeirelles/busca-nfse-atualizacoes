@@ -1,3 +1,3 @@
-Busca NFS-e 1.2.12
-Publicada em 16/12/2026 15:21
+Busca NFS-e 1.3.0
+Publicada em 18/12/2026 10:13
 Arquivo atualizado automaticamente a cada versão publicada (não apague).
